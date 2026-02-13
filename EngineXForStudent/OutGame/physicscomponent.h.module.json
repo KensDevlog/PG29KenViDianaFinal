@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "OutGame\\PhysicsComponent.h.obj",
+            "outputs": [
+                "C:\\Users\\pg29ken\\Documents\\T3CPP\\EngineXForStudent\\OutGame\\vc143.pdb",
+                "OutGame\\",
+                "C:\\Users\\pg29ken\\Documents\\T3CPP\\EngineXForStudent\\OutGame\\PhysicsComponent.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "Game\\Public\\Components\\PhysicsComponent.h",
+                    "source-path": "c:\\users\\pg29ken\\documents\\t3cpp\\enginexforstudent\\game\\public\\components\\physicscomponent.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

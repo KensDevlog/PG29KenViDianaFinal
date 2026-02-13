@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "OutGame\\PhysicsComponent.obj",
+            "outputs": [
+                "OutGame\\PhysicsComponent.h_8942AA5752792AAB.ifc.dt.module.json",
+                "OutGame\\PhysicsComponent.h_8942AA5752792AAB.ifc.dt.d.json",
+                "OutGame\\PhysicsComponent.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\Public\\Repos\\PG29KenViDianaFinal\\EngineXForStudent\\Game\\Public\\Components\\PhysicsComponent.h",
+                    "source-path": "c:\\users\\public\\repos\\pg29kenvidianafinal\\enginexforstudent\\game\\public\\components\\physicscomponent.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
